@@ -1,4 +1,4 @@
-# editwl NDS(i) wiki
+# editwl DS(i) documentation
 
 - **DS specifications**
 
